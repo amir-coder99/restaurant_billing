@@ -1,0 +1,14 @@
+Order ID,3
+Order Type,Dine-in
+Date & Time,2025-08-21 20:48:27
+Payment Method,Cash
+
+Item,Quantity,Price,GST %,Total
+Garlic Bread,1,5.99,5.0,5.99
+Soft Drink,1,1.99,12.0,1.99
+Chocolate Cake,1,6.99,12.0,6.99
+
+Subtotal,,,,14.97
+Discount,,,,-0.4491
+GST,,,,1.3771
+Total,,,,15.898000000000001

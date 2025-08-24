@@ -1,0 +1,15 @@
+Order ID,7
+Order Type,Takeaway
+Date & Time,2025-08-24 22:26:11
+Payment Method,Cash
+
+Item,Quantity,Price,GST %,Total
+Caesar Salad,1,8.99,5.0,8.99
+Ice Cream,1,4.99,12.0,4.99
+Chocolate Cake,2,6.99,12.0,13.98
+Coffee,2,2.99,12.0,5.98
+
+Subtotal,,,,33.94
+Discount,,,,-1.697
+GST,,,,3.4435000000000002
+Total,,,,35.686499999999995

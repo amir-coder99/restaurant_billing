@@ -1,0 +1,33 @@
+{
+    "order_id": 3,
+    "order_type": "Dine-in",
+    "datetime": "2025-08-21 20:48:27",
+    "payment_method": "Cash",
+    "items": [
+        {
+            "name": "Garlic Bread",
+            "quantity": 1,
+            "price": 5.99,
+            "gst_percent": 5.0,
+            "total": 5.99
+        },
+        {
+            "name": "Soft Drink",
+            "quantity": 1,
+            "price": 1.99,
+            "gst_percent": 12.0,
+            "total": 1.99
+        },
+        {
+            "name": "Chocolate Cake",
+            "quantity": 1,
+            "price": 6.99,
+            "gst_percent": 12.0,
+            "total": 6.99
+        }
+    ],
+    "subtotal": 14.97,
+    "discount_amount": 0.4491,
+    "gst_amount": 1.3771,
+    "total": 15.898000000000001
+}

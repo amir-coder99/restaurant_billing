@@ -1,0 +1,26 @@
+{
+    "order_id": 4,
+    "order_type": "Takeaway",
+    "datetime": "2025-08-21 21:44:42",
+    "payment_method": "Cash",
+    "items": [
+        {
+            "name": "Soft Drink",
+            "quantity": 1,
+            "price": 1.99,
+            "gst_percent": 12.0,
+            "total": 1.99
+        },
+        {
+            "name": "Garlic Bread",
+            "quantity": 1,
+            "price": 5.99,
+            "gst_percent": 5.0,
+            "total": 5.99
+        }
+    ],
+    "subtotal": 7.98,
+    "discount_amount": 0.07980000000000001,
+    "gst_amount": 0.5383,
+    "total": 8.438500000000001
+}

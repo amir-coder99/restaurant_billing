@@ -1,0 +1,15 @@
+Order ID,9
+Order Type,Takeaway
+Date & Time,2025-08-24 22:30:12
+Payment Method,Cash
+
+Item,Quantity,Price,GST %,Total
+Soft Drink,4,1.99,12.0,7.96
+Ice Cream,1,4.99,12.0,4.99
+Pepperoni Pizza,2,14.99,5.0,29.98
+Garlic Bread,3,5.99,5.0,17.97
+
+Subtotal,,,,60.9
+Discount,,,,-1.827
+GST,,,,3.9515000000000002
+Total,,,,63.0245

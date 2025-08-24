@@ -1,0 +1,40 @@
+{
+    "order_id": 1,
+    "order_type": "Dine-in",
+    "datetime": "2025-08-21 18:27:38",
+    "payment_method": "Cash",
+    "items": [
+        {
+            "name": "Chocolate Cake",
+            "quantity": 1,
+            "price": 6.99,
+            "gst_percent": 12.0,
+            "total": 6.99
+        },
+        {
+            "name": "Coffee",
+            "quantity": 1,
+            "price": 2.99,
+            "gst_percent": 12.0,
+            "total": 2.99
+        },
+        {
+            "name": "Soft Drink",
+            "quantity": 1,
+            "price": 1.99,
+            "gst_percent": 12.0,
+            "total": 1.99
+        },
+        {
+            "name": "Caesar Salad",
+            "quantity": 1,
+            "price": 8.99,
+            "gst_percent": 5.0,
+            "total": 8.99
+        }
+    ],
+    "subtotal": 20.96,
+    "discount_amount": 0.6288,
+    "gst_amount": 1.8859,
+    "total": 22.217100000000002
+}

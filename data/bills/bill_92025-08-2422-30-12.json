@@ -1,0 +1,40 @@
+{
+    "order_id": 9,
+    "order_type": "Takeaway",
+    "datetime": "2025-08-24 22:30:12",
+    "payment_method": "Cash",
+    "items": [
+        {
+            "name": "Soft Drink",
+            "quantity": 4,
+            "price": 1.99,
+            "gst_percent": 12.0,
+            "total": 7.96
+        },
+        {
+            "name": "Ice Cream",
+            "quantity": 1,
+            "price": 4.99,
+            "gst_percent": 12.0,
+            "total": 4.99
+        },
+        {
+            "name": "Pepperoni Pizza",
+            "quantity": 2,
+            "price": 14.99,
+            "gst_percent": 5.0,
+            "total": 29.98
+        },
+        {
+            "name": "Garlic Bread",
+            "quantity": 3,
+            "price": 5.99,
+            "gst_percent": 5.0,
+            "total": 17.97
+        }
+    ],
+    "subtotal": 60.9,
+    "discount_amount": 1.827,
+    "gst_amount": 3.9515000000000002,
+    "total": 63.0245
+}

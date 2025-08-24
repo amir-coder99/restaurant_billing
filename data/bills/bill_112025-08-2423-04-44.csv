@@ -1,0 +1,12 @@
+Order ID,11
+Order Type,Dine-in
+Date & Time,2025-08-24 23:04:44
+Payment Method,Cash
+
+Item,Quantity,Price,GST %,Total
+Garlic Bread,5,5.99,5.0,29.950000000000003
+
+Subtotal,,,,29.950000000000003
+Discount,,,,-0.0
+GST,,,,1.4975000000000003
+Total,,,,31.4475

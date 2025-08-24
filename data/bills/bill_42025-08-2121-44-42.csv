@@ -1,0 +1,13 @@
+Order ID,4
+Order Type,Takeaway
+Date & Time,2025-08-21 21:44:42
+Payment Method,Cash
+
+Item,Quantity,Price,GST %,Total
+Soft Drink,1,1.99,12.0,1.99
+Garlic Bread,1,5.99,5.0,5.99
+
+Subtotal,,,,7.98
+Discount,,,,-0.07980000000000001
+GST,,,,0.5383
+Total,,,,8.438500000000001

@@ -1,0 +1,19 @@
+{
+    "order_id": 11,
+    "order_type": "Dine-in",
+    "datetime": "2025-08-24 23:04:44",
+    "payment_method": "Cash",
+    "items": [
+        {
+            "name": "Garlic Bread",
+            "quantity": 5,
+            "price": 5.99,
+            "gst_percent": 5.0,
+            "total": 29.950000000000003
+        }
+    ],
+    "subtotal": 29.950000000000003,
+    "discount_amount": 0.0,
+    "gst_amount": 1.4975000000000003,
+    "total": 31.4475
+}

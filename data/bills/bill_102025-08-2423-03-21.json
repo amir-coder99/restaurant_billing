@@ -1,0 +1,61 @@
+{
+    "order_id": 10,
+    "order_type": "Dine-in",
+    "datetime": "2025-08-24 23:03:21",
+    "payment_method": "Card",
+    "items": [
+        {
+            "name": "Garlic Bread",
+            "quantity": 3,
+            "price": 5.99,
+            "gst_percent": 5.0,
+            "total": 17.97
+        },
+        {
+            "name": "Ice Cream",
+            "quantity": 3,
+            "price": 4.99,
+            "gst_percent": 12.0,
+            "total": 14.97
+        },
+        {
+            "name": "Coffee",
+            "quantity": 1,
+            "price": 2.99,
+            "gst_percent": 12.0,
+            "total": 2.99
+        },
+        {
+            "name": "Caesar Salad",
+            "quantity": 2,
+            "price": 8.99,
+            "gst_percent": 5.0,
+            "total": 17.98
+        },
+        {
+            "name": "Pepperoni Pizza",
+            "quantity": 1,
+            "price": 14.99,
+            "gst_percent": 5.0,
+            "total": 14.99
+        },
+        {
+            "name": "Margherita Pizza",
+            "quantity": 1,
+            "price": 12.99,
+            "gst_percent": 5.0,
+            "total": 12.99
+        },
+        {
+            "name": "Chocolate Cake",
+            "quantity": 1,
+            "price": 6.99,
+            "gst_percent": 12.0,
+            "total": 6.99
+        }
+    ],
+    "subtotal": 88.88,
+    "discount_amount": 3.5551999999999997,
+    "gst_amount": 6.1905,
+    "total": 91.5153
+}
